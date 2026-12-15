@@ -1,6 +1,8 @@
 # Kiln: multiband saturation (VST3 / AU / Standalone)
 
 Kiln splits your audio into up to 5 bands and saturates each one separately.
+
+![Kiln](docs/screenshot.png)
 The big display shows the live spectrum, the bands, and a drive curve you shape directly.
 
 ## Using it
